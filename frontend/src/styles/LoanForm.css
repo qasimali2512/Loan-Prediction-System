@@ -1,0 +1,203 @@
+.loan-card{
+    background:#ffffff;
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+    border:1px solid #e5e7eb;
+}
+
+.loan-card h1{
+    text-align:center;
+    color:#1d4ed8;
+    margin-bottom:8px;
+    font-size:32px;
+    font-weight:700;
+}
+
+.subtitle{
+    text-align:center;
+    color:#6b7280;
+    margin-bottom:30px;
+    font-size:15px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:22px;
+}
+
+.grid div{
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    margin-bottom:8px;
+    font-size:15px;
+    font-weight:600;
+    color:#374151;
+}
+
+input,
+select{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+    transition:.3s;
+
+    background:white;
+
+}
+
+input::placeholder{
+
+    color:#9ca3af;
+
+}
+
+input:focus,
+select:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 10px rgba(37,99,235,.25);
+
+}
+
+.button-group{
+
+    display:flex;
+
+    gap:18px;
+
+    margin-top:35px;
+
+}
+
+.predict-btn{
+
+    flex:1;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:15px;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.predict-btn:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+}
+
+.reset-btn{
+
+    flex:1;
+
+    background:#ef4444;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    padding:15px;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.reset-btn:hover{
+
+    background:#dc2626;
+
+    transform:translateY(-2px);
+
+}
+
+.error-box{
+
+    margin-top:25px;
+
+    background:#fee2e2;
+
+    color:#b91c1c;
+
+    border-left:5px solid #dc2626;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+}
+
+@media(max-width:992px){
+
+.grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.loan-card{
+
+padding:25px;
+
+}
+
+.loan-card h1{
+
+font-size:28px;
+
+}
+
+.button-group{
+
+flex-direction:column;
+
+}
+
+.predict-btn,
+.reset-btn{
+
+width:100%;
+
+}
+
+}

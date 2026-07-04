@@ -1,0 +1,43 @@
+.result-card{
+
+    margin-top:30px;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.success{
+
+    background:#ecfdf5;
+
+    border-left:8px solid #22c55e;
+
+}
+
+.danger{
+
+    background:#fef2f2;
+
+    border-left:8px solid #ef4444;
+
+}
+
+.result-card h2{
+
+    margin-bottom:15px;
+
+    font-size:30px;
+
+}
+
+.result-card p{
+
+    font-size:20px;
+
+}

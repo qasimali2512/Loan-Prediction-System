@@ -1,0 +1,17 @@
+.footer{
+    width:90vw;
+    margin:0;
+    padding:20px;
+    color: black;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.footer p{
+    margin:0;
+    text-align:center;
+}
